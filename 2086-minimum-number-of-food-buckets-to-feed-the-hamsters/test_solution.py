@@ -19,4 +19,4 @@ def test_examples(s, expected):
 
 
 def test_large():
-    assert Solution().minimumBuckets("H." * 50000) == 50000
+    assert Solution().minimumBuckets("H." * 50000) == 25000
